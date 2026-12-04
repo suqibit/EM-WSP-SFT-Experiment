@@ -46,3 +46,10 @@ python -m data_engineering.run_template_mvp
 
 OHF-Voice 表达资源的固定版本、上游作者、CC BY 4.0 许可与改编说明见[资源署名](data_engineering/ohf_voice_resources/README.md)。上游许可原文随对应资源保留。
 
+## 许可证
+
+- **原创软件采用 Apache-2.0。** 适用于本仓库发布的原创源码、脚本、测试、配套 Schema 和 Notebook 代码单元。允许商业使用、修改和再分发。再分发时请遵守第 4 条，包括附带许可证、保留适用声明，并在修改过的文件中作出显著说明。[Apache License 2.0 全文](LICENSE)
+- **原创研究文档采用 CC BY 4.0。** 适用于 README、任务规范、实验协议、操作清单、研究报告、原创图表及 Notebook 的说明文字。欢迎引用、翻译、改编和商业使用。转载或改编时请署名、链接许可证并说明改动。建议署名为「suqibit，EM-WSP-SFT-Experiment」，并附上所用版本的仓库链接。[CC BY 4.0 全文](LICENSES/CC-BY-4.0.txt) · [许可说明](https://creativecommons.org/licenses/by/4.0/)
+- **第三方材料沿用各自许可和署名。** OHF-Voice 中文资源及相应改编适用 CC BY 4.0，复用时请保留上游贡献者署名与改编说明。[OHF 来源及改编记录](data_engineering/ohf_voice_resources/README.md) · [随附上游许可证](data_engineering/ohf_voice_resources/upstream/LICENSE.md)
+
+上述项目授权限于仓库中已发布、且项目有权许可的材料。未公开的模型权重、适配器、训练语料、两套封存试卷及逐题记录均不在授权范围内。
