@@ -1,0 +1,25 @@
+{
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "max_tokens": 32768,
+  "data_source": "deepseek_v4_1_flash",
+  "total_skeletons": 24,
+  "completed_total": 24,
+  "skipped_existing": 0,
+  "newly_generated": 24,
+  "failed_count": 0,
+  "usage_summary": {
+    "api_calls": 24,
+    "succeeded_calls": 24,
+    "failed_attempts": 0,
+    "prompt_tokens": 18589,
+    "completion_tokens": 2998,
+    "total_tokens": 21587,
+    "prompt_cache_hit_tokens": 5888,
+    "prompt_cache_miss_tokens": 12701,
+    "estimated_cost": null,
+    "currency": null,
+    "pricing_note": "unpriced_unit_rates_not_set"
+  },
+  "leakage_guard_sha256": "67661b1d2e513040558af309627dfbf5ea9b475d854070c6e477a7ac5bd63098"
+}

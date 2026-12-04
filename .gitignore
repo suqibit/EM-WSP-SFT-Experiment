@@ -1,0 +1,52 @@
+# Python 虚拟环境
+.venv/
+venv/
+
+# PyCharm 本地配置
+.idea/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Jupyter Notebook 缓存
+.ipynb_checkpoints/
+
+# 环境变量及密钥
+.env
+
+# 模型权重及训练检查点
+*.safetensors
+*.pt
+*.pth
+checkpoints/
+models/
+
+# 本地独立审查压缩包
+/EM-*-review.zip
+
+# 私有实验制品与本机凭据
+*.zip
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.bin
+*.gguf
+*.ckpt
+*.npz
+*.safetensors
+*.sqlite*
+*.jsonl
+*.log
+*.pem
+*.key
+.env*
+*patch.json
+*test_lock_manifest.json
+private*/
+test_isolated/
+wandb/
+runs/
+!prototypes/skeleton_mvp/dev_skeletons_seed42.jsonl
+!prototypes/deepseek_pilot/pilot_skeletons_24.jsonl

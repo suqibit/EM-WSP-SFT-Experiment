@@ -1,0 +1,80 @@
+{
+  "protocol_version": "v0.3.0",
+  "precheck_stage": "base_model_colab_t4_bf16_dev_mvp_smoke",
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "cuda_version": "13.0",
+    "transformers": "5.22.1",
+    "accelerate": "1.15.0",
+    "safetensors": "0.8.0",
+    "jsonschema": "4.26.0",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "gpu_total_vram_gb": 14.563
+  },
+  "model": {
+    "model_dir": "/content/EM-WSP-SFT-Experiment/models/Qwen3.5-0.8B",
+    "hf_repo_id": "Qwen/Qwen3.5-0.8B",
+    "model_class": "Qwen3_5ForConditionalGeneration",
+    "weight_file": "model.safetensors-00001-of-00001.safetensors",
+    "weight_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+    "dtype": "bfloat16"
+  },
+  "prompt": {
+    "path": "prompts/system_prompt.txt",
+    "sha256": "074a9978bef64ed8a37009da6483b26859ca354eacf442e674ced90c120bf101",
+    "chars": 5062,
+    "autotokenizer_tokens": 2434
+  },
+  "decoding_params": {
+    "do_sample": false,
+    "max_new_tokens": 512,
+    "stress_max_new_tokens": 768,
+    "enable_thinking": false,
+    "pad_token_id": 248046
+  },
+  "performance": {
+    "sample_count": 24,
+    "load_vram_allocated_gb": 1.589,
+    "peak_vram_allocated_gb": 2.203,
+    "max_input_tokens": 2477,
+    "max_output_tokens": 192,
+    "avg_latency_s": 3.751,
+    "throughput_tokens_per_s": 11.53,
+    "s04_768_stress": {
+      "input_tokens": 2454,
+      "output_tokens": 29,
+      "finish_reason": "stop"
+    }
+  },
+  "base_zero_shot_eval": {
+    "total_samples": 24,
+    "valid_reference_count": 24,
+    "invalid_reference_count": 0,
+    "invalid_reference_indices": [],
+    "correct_count": 3,
+    "task_success_rate": 0.125,
+    "json_valid_count": 24,
+    "json_valid_rate": 1.0,
+    "schema_valid_count": 18,
+    "schema_valid_rate": 0.75,
+    "business_valid_count": 18,
+    "business_valid_rate": 0.75,
+    "cfcr_denominator": 0,
+    "canonical_form_count": 0,
+    "canonical_form_compliance_rate": null,
+    "hallucination_count": 0,
+    "tool_hallucination_rate": 0.0,
+    "truncated_count": 0,
+    "truncation_known_count": 24,
+    "truncation_unknown_count": 0,
+    "truncation_rate": 0.0,
+    "error_counts": {
+      "schema_validation_error": 6,
+      "status_mismatch": 15
+    },
+    "audit_passed": true
+  }
+}

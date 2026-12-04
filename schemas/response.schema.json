@@ -1,0 +1,326 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EM Response Schema v0.3.0",
+  "description": "EM 模拟智能家居与个人助手系统三态统一响应规范（v0.3.0：6 房间、8 接口、4 场景）",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "actions", "reason"],
+  "properties": {
+    "status": {
+      "enum": ["success", "clarify", "rejected"]
+    },
+    "actions": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/action"
+      }
+    },
+    "reason": {
+      "enum": [
+        null,
+        "missing_parameter",
+        "ambiguous_target",
+        "unsupported_action",
+        "invalid_parameter",
+        "conflicting_actions",
+        "irrelevant_request"
+      ]
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "status": {"const": "success"},
+        "actions": {"minItems": 1},
+        "reason": {"const": null}
+      }
+    },
+    {
+      "properties": {
+        "status": {"const": "clarify"},
+        "actions": {"maxItems": 0},
+        "reason": {
+          "enum": [
+            "missing_parameter",
+            "ambiguous_target"
+          ]
+        }
+      }
+    },
+    {
+      "properties": {
+        "status": {"const": "rejected"},
+        "actions": {"maxItems": 0},
+        "reason": {
+          "enum": [
+            "unsupported_action",
+            "invalid_parameter",
+            "conflicting_actions",
+            "irrelevant_request"
+          ]
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "all_room": {
+      "enum": [
+        "bedroom",
+        "living_room",
+        "study",
+        "kitchen",
+        "bathroom",
+        "balcony"
+      ]
+    },
+    "climate_room": {
+      "enum": [
+        "bedroom",
+        "living_room",
+        "study"
+      ]
+    },
+    "cover_room": {
+      "enum": [
+        "bedroom",
+        "living_room",
+        "study",
+        "balcony"
+      ]
+    },
+    "media_room": {
+      "enum": [
+        "living_room"
+      ]
+    },
+    "vacuum_room": {
+      "enum": [
+        "bedroom",
+        "living_room",
+        "study",
+        "kitchen"
+      ]
+    },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action", "parameters"],
+      "properties": {
+        "action": {"type": "string"},
+        "parameters": {"type": "object"}
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "action": {"const": "set_light"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["room"],
+              "anyOf": [
+                {"required": ["state"]},
+                {"required": ["brightness"]},
+                {"required": ["color_temp"]}
+              ],
+              "properties": {
+                "room": {"$ref": "#/$defs/all_room"},
+                "state": {"type": "boolean"},
+                "brightness": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "color_temp": {
+                  "enum": ["warm", "neutral", "cool"]
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "set_climate"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["room"],
+              "anyOf": [
+                {"required": ["mode"]},
+                {"required": ["temperature"]},
+                {"required": ["fan_mode"]}
+              ],
+              "properties": {
+                "room": {"$ref": "#/$defs/climate_room"},
+                "mode": {
+                  "enum": ["cool", "heat", "dry", "off"]
+                },
+                "temperature": {
+                  "type": "integer",
+                  "minimum": 18,
+                  "maximum": 30
+                },
+                "fan_mode": {
+                  "enum": ["auto", "low", "medium", "high"]
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "set_cover"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["room"],
+              "anyOf": [
+                {"required": ["state"]},
+                {"required": ["position"]}
+              ],
+              "properties": {
+                "room": {"$ref": "#/$defs/cover_room"},
+                "state": {
+                  "enum": ["open", "close"]
+                },
+                "position": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "set_ventilation"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "anyOf": [
+                {"required": ["state"]},
+                {"required": ["level"]}
+              ],
+              "properties": {
+                "state": {"type": "boolean"},
+                "level": {
+                  "enum": ["auto", "low", "medium", "high"]
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "set_dnd"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state"],
+              "properties": {
+                "state": {"type": "boolean"}
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "set_media"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["room"],
+              "anyOf": [
+                {"required": ["playback"]},
+                {"required": ["mute"]},
+                {"required": ["volume"]}
+              ],
+              "properties": {
+                "room": {"$ref": "#/$defs/media_room"},
+                "playback": {
+                  "enum": ["play", "pause"]
+                },
+                "mute": {"type": "boolean"},
+                "volume": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "control_vacuum"},
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["action"],
+              "properties": {
+                "action": {
+                  "enum": ["start", "pause", "return_to_base"]
+                },
+                "room": {"$ref": "#/$defs/vacuum_room"}
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "action": {"const": "query_state"},
+            "parameters": {
+              "type": "object",
+              "oneOf": [
+                {
+                  "additionalProperties": false,
+                  "required": ["target", "room"],
+                  "properties": {
+                    "target": {
+                      "enum": ["light", "temperature", "humidity"]
+                    },
+                    "room": {"$ref": "#/$defs/all_room"}
+                  }
+                },
+                {
+                  "additionalProperties": false,
+                  "required": ["target", "room"],
+                  "properties": {
+                    "target": {"const": "climate"},
+                    "room": {"$ref": "#/$defs/climate_room"}
+                  }
+                },
+                {
+                  "additionalProperties": false,
+                  "required": ["target", "room"],
+                  "properties": {
+                    "target": {"const": "cover"},
+                    "room": {"$ref": "#/$defs/cover_room"}
+                  }
+                },
+                {
+                  "additionalProperties": false,
+                  "required": ["target", "room"],
+                  "properties": {
+                    "target": {"const": "media"},
+                    "room": {"$ref": "#/$defs/media_room"}
+                  }
+                },
+                {
+                  "additionalProperties": false,
+                  "required": ["target"],
+                  "properties": {
+                    "target": {
+                      "enum": ["ventilation", "dnd", "vacuum"]
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "loader": "safetensors.torch.load_file",
+  "mmap": true,
+  "all_shapes_and_dtypes_match": true,
+  "tensor_count": 488,
+  "scalar_count": 873438784,
+  "storage_bytes": 1746882752,
+  "seconds": 3.2157399999996414,
+  "cpu_seconds": 2.5625,
+  "peak_rss_bytes": 372805632
+}

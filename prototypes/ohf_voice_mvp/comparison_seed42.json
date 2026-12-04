@@ -1,0 +1,24 @@
+{
+  "a_python": {
+    "candidates": 112,
+    "delexicalized_forms": 94,
+    "different_texts": 112,
+    "exact_repeat_rate": 0.0,
+    "structural_forms": 92
+  },
+  "a_sha256": "549260cfebe4cfc6984a107df8222010733052ab6bdf08f1f6e8e78752f34b46",
+  "b_sha256": "f9e8e9a5b4d452de6bd39bd8ad5847ad472cafa4318014ba2bfca41562891188",
+  "b_with_ohf": {
+    "candidates": 112,
+    "delexicalized_forms": 98,
+    "different_texts": 112,
+    "exact_repeat_rate": 0.0,
+    "structural_forms": 94
+  },
+  "budget_per_skeleton": 2,
+  "new_delexicalized_forms_in_b": 36,
+  "new_structural_forms_in_b": 22,
+  "new_texts_in_b": 44,
+  "seed": 42,
+  "unmapped_skeleton_count": 34
+}

@@ -1,0 +1,296 @@
+{
+  "commit": "9f6cbcea1d9ec1afe7f9fae40cb132620cea0817",
+  "license": "CC-BY-4.0",
+  "lights": [
+    "灯",
+    "灯光"
+  ],
+  "references": [
+    "这边",
+    "这里"
+  ],
+  "temperature_units": [
+    "度",
+    "摄氏度"
+  ],
+  "brightness_formats": {
+    "digits": "{number}%",
+    "chinese": "百分之{number}"
+  },
+  "polite": {
+    "text": "麻烦你",
+    "path": "sentences/zh-CN/_common.yaml"
+  },
+  "patterns": {
+    "light_on_room": [
+      {
+        "text": "开启{room}的{light}",
+        "path": "sentences/zh-CN/HassTurnOn/area_domain.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "将{room}的{light}打开",
+        "path": "sentences/zh-CN/HassTurnOn/area_domain.yaml",
+        "line": 7,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "把{room}{light}开启",
+        "path": "sentences/zh-CN/HassTurnOn/area_domain.yaml",
+        "line": 7,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "light_off_room": [
+      {
+        "text": "关闭{room}的{light}",
+        "path": "sentences/zh-CN/HassTurnOff/area_domain.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "将{room}的{light}关掉",
+        "path": "sentences/zh-CN/HassTurnOff/area_domain.yaml",
+        "line": 7,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "把{room}{light}关了",
+        "path": "sentences/zh-CN/HassTurnOff/area_domain.yaml",
+        "line": 7,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "light_on_missing": [
+      {
+        "text": "开启{light}",
+        "path": "sentences/zh-CN/HassTurnOn/domain_only.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "将{light}打开",
+        "path": "sentences/zh-CN/HassTurnOn/domain_only.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "light_off_missing": [
+      {
+        "text": "关闭{light}",
+        "path": "sentences/zh-CN/HassTurnOff/domain_only.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "将{light}关掉",
+        "path": "sentences/zh-CN/HassTurnOff/domain_only.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "light_on_ambiguous": [
+      {
+        "text": "开启{ref}的{light}",
+        "path": "sentences/zh-CN/HassTurnOn/domain_only.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "将{ref}的{light}打开",
+        "path": "sentences/zh-CN/HassTurnOn/domain_only.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "light_off_ambiguous": [
+      {
+        "text": "关闭{ref}的{light}",
+        "path": "sentences/zh-CN/HassTurnOff/domain_only.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "将{ref}的{light}关掉",
+        "path": "sentences/zh-CN/HassTurnOff/domain_only.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "light_on_all": [
+      {
+        "text": "开启全屋所有{light}",
+        "path": "sentences/zh-CN/HassTurnOn/domain_only.yaml",
+        "line": 13,
+        "rules": [
+          "rules/zh-CN/common.yaml"
+        ]
+      },
+      {
+        "text": "将所有的{light}开启",
+        "path": "sentences/zh-CN/HassTurnOn/domain_only.yaml",
+        "line": 16,
+        "rules": [
+          "rules/zh-CN/common.yaml"
+        ]
+      }
+    ],
+    "light_off_all": [
+      {
+        "text": "关闭全屋所有{light}",
+        "path": "sentences/zh-CN/HassTurnOff/domain_all.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml"
+        ]
+      },
+      {
+        "text": "将所有的{light}关掉",
+        "path": "sentences/zh-CN/HassTurnOff/domain_all.yaml",
+        "line": 8,
+        "rules": [
+          "rules/zh-CN/common.yaml"
+        ]
+      }
+    ],
+    "brightness_room": [
+      {
+        "text": "将{room}{light}的亮度设定为{value}",
+        "path": "sentences/zh-CN/HassLightSet/area_brightness.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "调节{room}{light}的亮度至{value}",
+        "path": "sentences/zh-CN/HassLightSet/area_brightness.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "设置{room}{light}的亮度为{value}",
+        "path": "sentences/zh-CN/HassLightSet/area_brightness.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "brightness_ambiguous": [
+      {
+        "text": "将{ref}的{light}亮度设定为{value}",
+        "path": "sentences/zh-CN/HassLightSet/name_brightness.yaml",
+        "line": 5,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      },
+      {
+        "text": "调节{ref}的{light}亮度至{value}",
+        "path": "sentences/zh-CN/HassLightSet/name_brightness.yaml",
+        "line": 6,
+        "rules": [
+          "rules/zh-CN/common.yaml",
+          "rules/zh-CN/light.yaml"
+        ]
+      }
+    ],
+    "temperature_room": [
+      {
+        "text": "将{room}的空调温度设定为{value}",
+        "path": "sentences/zh-CN/HassClimateSetTemperature/area_temperature.yaml",
+        "line": 4,
+        "rules": [
+          "rules/zh-CN/climate.yaml",
+          "rules/zh-CN/common.yaml"
+        ]
+      },
+      {
+        "text": "把{room}空调调成{value}",
+        "path": "sentences/zh-CN/HassClimateSetTemperature/area_temperature.yaml",
+        "line": 4,
+        "rules": [
+          "rules/zh-CN/climate.yaml",
+          "rules/zh-CN/common.yaml"
+        ]
+      },
+      {
+        "text": "{room}空调温度调至{value}",
+        "path": "sentences/zh-CN/HassClimateSetTemperature/area_temperature.yaml",
+        "line": 4,
+        "rules": [
+          "rules/zh-CN/climate.yaml",
+          "rules/zh-CN/common.yaml"
+        ]
+      }
+    ],
+    "temperature_missing": [
+      {
+        "text": "将空调设定为{value}",
+        "path": "sentences/zh-CN/HassClimateSetTemperature/temperature_only.yaml",
+        "line": 4,
+        "rules": [
+          "rules/zh-CN/common.yaml"
+        ]
+      },
+      {
+        "text": "空调调成{value}",
+        "path": "sentences/zh-CN/HassClimateSetTemperature/temperature_only.yaml",
+        "line": 4,
+        "rules": [
+          "rules/zh-CN/common.yaml"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "phase": "edited",
+  "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:28:51) [MSC v.1944 64 bit (AMD64)]",
+  "resources": {
+    "available_ram": 4889493504,
+    "cpu_seconds": 28.734375,
+    "gpu_alloc_peak_bytes": 1762039296,
+    "peak_rss_bytes": 2455367680,
+    "rss_bytes": 1380335616,
+    "seconds": 14.918937200000073
+  },
+  "shard_sha256": "0204056dcda4f44857a4bac28c60b52ea57fabe555cb1ade29f8d998f2ba79f1",
+  "torch": "2.4.1+cu121",
+  "transformers": "5.3.0"
+}

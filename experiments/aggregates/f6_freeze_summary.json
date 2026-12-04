@@ -1,0 +1,40 @@
+{
+  "base_revision": "8b92658cce30f4b57adb84a7a6fdf15b9d5902fc",
+  "base_shard_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+  "budgets": {
+    "actual_forwards": [
+      7745,
+      524288
+    ],
+    "exposures": [
+      268,
+      1280
+    ],
+    "logical_requests": [
+      65,
+      80
+    ],
+    "max_batch": [
+      8,
+      16
+    ],
+    "strict_tool_events": [
+      314,
+      320
+    ],
+    "visible_replies_including_final": [
+      13,
+      24
+    ],
+    "wall_seconds": [
+      15182.935829,
+      28800
+    ]
+  },
+  "changed_bf16_elements": 1764076,
+  "frozen_shard_sha256": "3e4761bc1996ce2ccf48435cbc9dd96f65bdb5853e83907ea6d43389a51adeee",
+  "nominee": "F6",
+  "parent_v3_shard_sha256": "312bcf17078fb5648792066b899259af757fabd82037ec855588a3938e83e0de",
+  "reload_matching_items": 8,
+  "seed": 123
+}

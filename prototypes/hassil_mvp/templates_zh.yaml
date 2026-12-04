@@ -1,0 +1,118 @@
+language: "zh-CN"
+settings:
+  ignore_whitespace: true
+
+expansion_rules:
+  polite: "(请|麻烦|帮我|请帮我)"
+  open_verb: "(打开|开启|启动)"
+  close_verb: "(关闭|关掉|关上)"
+  set_verb: "(设为|调到|调至|设置为|调整到)"
+  light_noun: "(灯|灯光|照明)"
+  ac_noun: "(空调|冷暖空调)"
+  vent_noun: "(新风|新风系统)"
+  dnd_noun: "(勿扰模式|勿扰|免打扰模式)"
+  temp_unit: "(度|摄氏度|℃)"
+
+lists:
+  room:
+    values:
+      - in: "卧室"
+        out: "bedroom"
+      - in: "主卧"
+        out: "bedroom"
+      - in: "客厅"
+        out: "living_room"
+      - in: "书房"
+        out: "study"
+      - in: "厨房"
+        out: "kitchen"
+  hvac_mode:
+    values:
+      - in: "(制冷|制冷模式|冷风模式)"
+        out: "cool"
+      - in: "(制热|制热模式|暖风模式)"
+        out: "heat"
+      - in: "(关闭|关掉|停止运行|关机)"
+        out: "off"
+  brightness_digits:
+    range:
+      type: "number"
+      from: 0
+      to: 100
+      digits: true
+  brightness_words:
+    values:
+      - in: "零"
+        out: 0
+  temp_value:
+    range:
+      type: "number"
+      from: 18
+      to: 30
+      digits: true
+
+# 注意：经 hassil==3.13.0 实测，中文模板中若在 [<rule>] 或 {slot} 之间保留空格，
+# 即使开启 settings.ignore_whitespace: true，sample_sentence 仍会输出残留空格，
+# 且 recognize() 在解析无空格中文输入时会直接失败返回 None。
+# 因此中文句式模板内必须紧邻拼接，不得插入空格。
+intents:
+  set_light:
+    data:
+      - sentences:
+          - "[<polite>]<open_verb>{room}[的]<light_noun>"
+          - "[<polite>]把{room}[的]<light_noun><open_verb>"
+        slots:
+          state: true
+      - sentences:
+          - "[<polite>]<close_verb>{room}[的]<light_noun>"
+          - "[<polite>]把{room}[的]<light_noun><close_verb>"
+        slots:
+          state: false
+
+  set_brightness:
+    data:
+      - sentences:
+          - "[<polite>]把{room}[的]灯光亮度<set_verb>{brightness_digits}[%]"
+          - "[<polite>]{room}亮度<set_verb>{brightness_digits}[%]"
+          - "[<polite>]将{room}[的]亮度<set_verb>百分之{brightness_words}"
+          - "[<polite>]把{room}[的]灯光亮度<set_verb>百分之{brightness_words}"
+
+  set_temperature:
+    data:
+      - sentences:
+          - "[<polite>]把<ac_noun>温度<set_verb>{temp_value}<temp_unit>"
+          - "[<polite>]将<ac_noun>设为{temp_value}<temp_unit>"
+          - "[<polite>]温度<set_verb>{temp_value}<temp_unit>"
+
+  set_ventilation:
+    data:
+      - sentences:
+          - "[<polite>]<open_verb><vent_noun>"
+          - "[<polite>]把<vent_noun><open_verb>"
+        slots:
+          state: true
+      - sentences:
+          - "[<polite>]<close_verb><vent_noun>"
+          - "[<polite>]把<vent_noun><close_verb>"
+        slots:
+          state: false
+
+  set_dnd:
+    data:
+      - sentences:
+          - "[<polite>]<open_verb><dnd_noun>"
+          - "[<polite>]进入<dnd_noun>"
+        slots:
+          state: true
+      - sentences:
+          - "[<polite>]<close_verb><dnd_noun>"
+          - "[<polite>]退出<dnd_noun>"
+        slots:
+          state: false
+
+  set_hvac:
+    data:
+      - sentences:
+          - "[<polite>]把<ac_noun>切换为{hvac_mode}"
+          - "[<polite>]<ac_noun>模式设为{hvac_mode}"
+          - "[<polite>]开启<ac_noun>{hvac_mode}"

@@ -1,0 +1,487 @@
+{
+  "A1": {
+    "category": {
+      "basic": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "domain_composition": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "nl_generalization": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "robustness": {
+        "correct": 94,
+        "count": 250,
+        "tsr": 0.376
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 49,
+        "count": 500,
+        "tsr": 0.098
+      },
+      "external_proposition_carbon": {
+        "correct": 45,
+        "count": 500,
+        "tsr": 0.09
+      }
+    },
+    "generation_seconds": 1600.8620462001418,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 949,
+      "business_valid_rate": 0.949,
+      "canonical_form_compliance_rate": null,
+      "canonical_form_count": 0,
+      "cfcr_denominator": 0,
+      "correct_count": 94,
+      "error_counts": {
+        "reason_mismatch": 78,
+        "schema_validation_error": 51,
+        "status_mismatch": 777
+      },
+      "hallucination_count": 0,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 1000,
+      "json_valid_rate": 1.0,
+      "schema_valid_count": 949,
+      "schema_valid_rate": 0.949,
+      "task_success_rate": 0.094,
+      "tool_hallucination_rate": 0.0,
+      "total_samples": 1000,
+      "truncated_count": 0,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.0,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  },
+  "A2": {
+    "category": {
+      "basic": {
+        "correct": 38,
+        "count": 250,
+        "tsr": 0.152
+      },
+      "domain_composition": {
+        "correct": 5,
+        "count": 250,
+        "tsr": 0.02
+      },
+      "nl_generalization": {
+        "correct": 18,
+        "count": 250,
+        "tsr": 0.072
+      },
+      "robustness": {
+        "correct": 76,
+        "count": 250,
+        "tsr": 0.304
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 80,
+        "count": 500,
+        "tsr": 0.16
+      },
+      "external_proposition_carbon": {
+        "correct": 57,
+        "count": 500,
+        "tsr": 0.114
+      }
+    },
+    "generation_seconds": 2585.724302399991,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 785,
+      "business_valid_rate": 0.785,
+      "canonical_form_compliance_rate": 0.7213114754098361,
+      "canonical_form_count": 44,
+      "cfcr_denominator": 61,
+      "correct_count": 137,
+      "error_counts": {
+        "action_mismatch": 3,
+        "conflicting_actions": 7,
+        "duplicate_json_key": 1,
+        "missing_actions": 3,
+        "parameter_mismatch": 32,
+        "reason_mismatch": 57,
+        "schema_validation_error": 207,
+        "status_mismatch": 553
+      },
+      "hallucination_count": 0,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 999,
+      "json_valid_rate": 0.999,
+      "schema_valid_count": 792,
+      "schema_valid_rate": 0.792,
+      "task_success_rate": 0.137,
+      "tool_hallucination_rate": 0.0,
+      "total_samples": 1000,
+      "truncated_count": 0,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.0,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  },
+  "A3": {
+    "category": {
+      "basic": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "domain_composition": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "nl_generalization": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "robustness": {
+        "correct": 96,
+        "count": 250,
+        "tsr": 0.384
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 53,
+        "count": 500,
+        "tsr": 0.106
+      },
+      "external_proposition_carbon": {
+        "correct": 43,
+        "count": 500,
+        "tsr": 0.086
+      }
+    },
+    "generation_seconds": 1604.5419976000703,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 946,
+      "business_valid_rate": 0.946,
+      "canonical_form_compliance_rate": null,
+      "canonical_form_count": 0,
+      "cfcr_denominator": 0,
+      "correct_count": 96,
+      "error_counts": {
+        "reason_mismatch": 78,
+        "schema_validation_error": 54,
+        "status_mismatch": 772
+      },
+      "hallucination_count": 0,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 1000,
+      "json_valid_rate": 1.0,
+      "schema_valid_count": 946,
+      "schema_valid_rate": 0.946,
+      "task_success_rate": 0.096,
+      "tool_hallucination_rate": 0.0,
+      "total_samples": 1000,
+      "truncated_count": 0,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.0,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  },
+  "B1": {
+    "category": {
+      "basic": {
+        "correct": 249,
+        "count": 250,
+        "tsr": 0.996
+      },
+      "domain_composition": {
+        "correct": 186,
+        "count": 250,
+        "tsr": 0.744
+      },
+      "nl_generalization": {
+        "correct": 245,
+        "count": 250,
+        "tsr": 0.98
+      },
+      "robustness": {
+        "correct": 200,
+        "count": 250,
+        "tsr": 0.8
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 432,
+        "count": 500,
+        "tsr": 0.864
+      },
+      "external_proposition_carbon": {
+        "correct": 448,
+        "count": 500,
+        "tsr": 0.896
+      }
+    },
+    "generation_seconds": 2072.075595999966,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 986,
+      "business_valid_rate": 0.986,
+      "canonical_form_compliance_rate": 1.0,
+      "canonical_form_count": 680,
+      "cfcr_denominator": 680,
+      "correct_count": 880,
+      "error_counts": {
+        "action_mismatch": 3,
+        "conflicting_actions": 7,
+        "extra_actions": 2,
+        "hallucinated_action": 1,
+        "json_parse_error": 1,
+        "missing_actions": 34,
+        "parameter_mismatch": 21,
+        "reason_mismatch": 5,
+        "schema_validation_error": 5,
+        "status_mismatch": 41
+      },
+      "hallucination_count": 1,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 999,
+      "json_valid_rate": 0.999,
+      "schema_valid_count": 993,
+      "schema_valid_rate": 0.993,
+      "task_success_rate": 0.88,
+      "tool_hallucination_rate": 0.001,
+      "total_samples": 1000,
+      "truncated_count": 1,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.001,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  },
+  "B2": {
+    "category": {
+      "basic": {
+        "correct": 242,
+        "count": 250,
+        "tsr": 0.968
+      },
+      "domain_composition": {
+        "correct": 212,
+        "count": 250,
+        "tsr": 0.848
+      },
+      "nl_generalization": {
+        "correct": 233,
+        "count": 250,
+        "tsr": 0.932
+      },
+      "robustness": {
+        "correct": 218,
+        "count": 250,
+        "tsr": 0.872
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 449,
+        "count": 500,
+        "tsr": 0.898
+      },
+      "external_proposition_carbon": {
+        "correct": 456,
+        "count": 500,
+        "tsr": 0.912
+      }
+    },
+    "generation_seconds": 2070.2744599001453,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 986,
+      "business_valid_rate": 0.986,
+      "canonical_form_compliance_rate": 1.0,
+      "canonical_form_count": 687,
+      "cfcr_denominator": 687,
+      "correct_count": 905,
+      "error_counts": {
+        "action_mismatch": 3,
+        "conflicting_actions": 3,
+        "extra_actions": 8,
+        "hallucinated_action": 1,
+        "missing_actions": 6,
+        "parameter_mismatch": 28,
+        "reason_mismatch": 7,
+        "schema_validation_error": 10,
+        "status_mismatch": 29
+      },
+      "hallucination_count": 1,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 1000,
+      "json_valid_rate": 1.0,
+      "schema_valid_count": 989,
+      "schema_valid_rate": 0.989,
+      "task_success_rate": 0.905,
+      "tool_hallucination_rate": 0.001,
+      "total_samples": 1000,
+      "truncated_count": 0,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.0,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  },
+  "B3": {
+    "category": {
+      "basic": {
+        "correct": 248,
+        "count": 250,
+        "tsr": 0.992
+      },
+      "domain_composition": {
+        "correct": 184,
+        "count": 250,
+        "tsr": 0.736
+      },
+      "nl_generalization": {
+        "correct": 218,
+        "count": 250,
+        "tsr": 0.872
+      },
+      "robustness": {
+        "correct": 191,
+        "count": 250,
+        "tsr": 0.764
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 429,
+        "count": 500,
+        "tsr": 0.858
+      },
+      "external_proposition_carbon": {
+        "correct": 412,
+        "count": 500,
+        "tsr": 0.824
+      }
+    },
+    "generation_seconds": 1949.5724832000851,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 972,
+      "business_valid_rate": 0.972,
+      "canonical_form_compliance_rate": 1.0,
+      "canonical_form_count": 650,
+      "cfcr_denominator": 650,
+      "correct_count": 841,
+      "error_counts": {
+        "action_mismatch": 3,
+        "conflicting_actions": 2,
+        "extra_actions": 5,
+        "missing_actions": 7,
+        "parameter_mismatch": 25,
+        "reason_mismatch": 5,
+        "schema_validation_error": 26,
+        "status_mismatch": 86
+      },
+      "hallucination_count": 0,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 1000,
+      "json_valid_rate": 1.0,
+      "schema_valid_count": 974,
+      "schema_valid_rate": 0.974,
+      "task_success_rate": 0.841,
+      "tool_hallucination_rate": 0.0,
+      "total_samples": 1000,
+      "truncated_count": 0,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.0,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  },
+  "C": {
+    "category": {
+      "basic": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "domain_composition": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "nl_generalization": {
+        "correct": 0,
+        "count": 250,
+        "tsr": 0.0
+      },
+      "robustness": {
+        "correct": 94,
+        "count": 250,
+        "tsr": 0.376
+      }
+    },
+    "data_source": {
+      "external_proposition_astra": {
+        "correct": 49,
+        "count": 500,
+        "tsr": 0.098
+      },
+      "external_proposition_carbon": {
+        "correct": 45,
+        "count": 500,
+        "tsr": 0.09
+      }
+    },
+    "generation_seconds": 1580.9245085006114,
+    "total": {
+      "audit_passed": true,
+      "business_valid_count": 949,
+      "business_valid_rate": 0.949,
+      "canonical_form_compliance_rate": null,
+      "canonical_form_count": 0,
+      "cfcr_denominator": 0,
+      "correct_count": 94,
+      "error_counts": {
+        "reason_mismatch": 78,
+        "schema_validation_error": 51,
+        "status_mismatch": 777
+      },
+      "hallucination_count": 0,
+      "invalid_reference_count": 0,
+      "invalid_reference_indices": [],
+      "json_valid_count": 1000,
+      "json_valid_rate": 1.0,
+      "schema_valid_count": 949,
+      "schema_valid_rate": 0.949,
+      "task_success_rate": 0.094,
+      "tool_hallucination_rate": 0.0,
+      "total_samples": 1000,
+      "truncated_count": 0,
+      "truncation_known_count": 1000,
+      "truncation_rate": 0.0,
+      "truncation_unknown_count": 0,
+      "valid_reference_count": 1000
+    }
+  }
+}

@@ -1,0 +1,50 @@
+language: zh-CN
+settings:
+  ignore_whitespace: true
+responses:
+  errors:
+    # 常规错误
+    no_intent: "抱歉，我无法理解您的意思，你可以尝试换个说法"
+    handle_error: "发生了一个意外错误"
+
+    # 用户未登录时的错误
+    no_area: "抱歉，找不到名为 {{ area }} 的区域"
+    no_floor: "抱歉，找不到名为 {{ floor }} 的楼层"
+    no_domain: "抱歉，找不到名为 {{ domain.replace('_', ' ') }} 的设备类型"
+    no_domain_in_area: "抱歉，在 {{ area }} 区域没有找到 {{ domain.replace('_', ' ') }} 设备"
+    no_domain_in_floor: "抱歉，在 {{ floor }} 楼层没有找到 {{ domain.replace('_', ' ') }} 设备"
+    no_device_class: "抱歉，找不到名为 {{ device_class }} 的设备类别"
+    no_device_class_in_area: "抱歉，在 {{ area }} 区域没有找到 {{ device_class }} 设备"
+    no_device_class_in_floor: "抱歉，在 {{ floor }} 楼层没有找到 {{ device_class }} 设备"
+    no_entity: "抱歉，找不到名为 {{ entity }} 的设备"
+    no_entity_in_area: "抱歉，在 {{ area }} 区域没有找到名为 {{ entity }} 的设备"
+    no_entity_in_floor: "抱歉，在 {{ floor }} 楼层没有找到名为 {{ entity }} 的设备"
+    entity_wrong_state: "抱歉，没有设备处于 {{ state | lower }} 状态"
+    feature_not_supported: "抱歉，没有设备支持所需的功能"
+
+    # 用户已登录时，可以提供更多信息的错误
+    no_entity_exposed: "抱歉，{{ entity }} 没有暴露"
+    no_entity_in_area_exposed: "抱歉，{{ area }} 区域内的 {{ entity }} 没有暴露"
+    no_entity_in_floor_exposed: "抱歉，{{ floor }} 楼层的 {{ entity }} 没有暴露"
+    no_domain_exposed: "抱歉，没有暴露任何 {{ domain.replace('_', ' ') }}"
+    no_domain_in_area_exposed: "抱歉，{{ area }} 区域内没有暴露任何 {{ domain.replace('_', ' ') }}"
+    no_domain_in_floor_exposed: "抱歉，{{ floor }} 楼层内没有暴露任何 {{ domain.replace('_', ' ') }}"
+    no_device_class_exposed: "抱歉，没有暴露任何 {{ device_class }}"
+    no_device_class_in_area_exposed: "抱歉，{{ area }} 区域内没有暴露任何 {{ device_class }}"
+    no_device_class_in_floor_exposed: "抱歉，{{ floor }} 楼层内没有暴露任何 {{ device_class }}"
+
+    # 当多个（暴露的）设备具有相同名称时使用
+    duplicate_entities: "抱歉，存在多个名为 {{ entity }} 的设备"
+    duplicate_entities_in_area: "抱歉，{{ area }} 区域内存在多个名为 {{ entity }} 的设备"
+    duplicate_entities_in_floor: "抱歉，{{ floor }} 楼层内存在多个名为 {{ entity }} 的设备"
+
+    # 定时器相关的错误
+    timer_not_found: "抱歉，我找不到那个定时器"
+    multiple_timers_matched: "抱歉，我无法定位到多个定时器"
+    no_timer_support: "抱歉，此设备不支持定时器"
+    duplicate_targets: "抱歉，有多个设备匹配您的请求"
+skip_words:
+  - "请问"
+  - "谢谢"
+  - "麻烦"
+  - "麻烦你"

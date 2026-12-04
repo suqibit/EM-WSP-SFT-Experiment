@@ -1,0 +1,9 @@
+# 保持开发 JSONL 与生成器输出的 LF 一致，以便跨平台核验字节和 SHA-256。
+/prototypes/skeleton_mvp/dev_skeletons_seed42.jsonl text eol=lf
+/prototypes/template_mvp/dev_candidates_seed42.jsonl text eol=lf
+
+# 保存固定上游文件的原始字节，以及开发试验输出的 LF。
+/data_engineering/ohf_voice_resources/upstream/** -text
+/data_engineering/ohf_voice_resources/*.json text eol=lf
+/prototypes/ohf_voice_mvp/*.json text eol=lf
+/prototypes/ohf_voice_mvp/*.jsonl text eol=lf

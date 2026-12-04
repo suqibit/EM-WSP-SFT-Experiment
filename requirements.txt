@@ -1,0 +1,10 @@
+# EM-WSP-SFT-Experiment 项目依赖配置
+# 适用于本地规范校验及训练、验证语料生产。
+# 正式实验阶段（Google Colab GPU 环境）的 torch、transformers、peft 等依赖
+# 将依据 PROTOCOL.md 在正式实验前统一锁定版本并补充。
+
+# 核心校验依赖：用于 JSON Schema (Draft 2020-12) 校验与单元测试
+jsonschema==4.26.0
+
+# 正式教师语料生产通过 HTTP/2 直连官方接口，复用连接。
+httpx[http2]==0.29.0

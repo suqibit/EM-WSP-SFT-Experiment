@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/OHF-Voice/intents",
+  "commit": "9f6cbcea1d9ec1afe7f9fae40cb132620cea0817",
+  "retrieved_on": "2026-11-30",
+  "license": "CC-BY-4.0",
+  "license_file": "LICENSE.md",
+  "attribution": "OHF-Voice/intents contributors (Intents to be used with Home Assistant)",
+  "files": {
+    "LICENSE.md": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "lists/climate.yaml": "d813d9ca8ab916b8eaa8afe42867eb90864998f8a738173abc8d002d6c60aaf3",
+    "lists/lights.yaml": "51a5579c29af824c41d3be6730e62a233b462d4c584d9d6c12afa233c22feccf",
+    "lists/zh-CN/lights.yaml": "c8479796f57577822d77e77e6ab79fff2bddbe24c1eee3d4edac2a98f763786f",
+    "rules/zh-CN/climate.yaml": "e8184098af9284b405c16bac18b1d127b924d54ec630f8628a86971134e3ad27",
+    "rules/zh-CN/common.yaml": "0b0ee5df78fd15db62de7ab7878e888eec9ecb6cd2f0d65c4bc5fb3cc9be7929",
+    "rules/zh-CN/light.yaml": "be59e28ade84ebed17bfcc6d3d64dd5b51eb105c00ee50b6505d8e76b6a1488f",
+    "rules/zh-CN/verbs.yaml": "54d38c178f728dbb8367d9c7923c13a75cdec19e892ce1c3c95a344aeb96bd39",
+    "sentences/zh-CN/HassClimateSetTemperature/area_temperature.yaml": "aee9c83ccd2aa0ad8237ac0195fe0a912e957f706e7b053386bb9724a579ed7a",
+    "sentences/zh-CN/HassClimateSetTemperature/name_temperature.yaml": "954d9c9da431f47d0cc9452daf35a6f1df7f3742991338bcfbe0aace97e3f5a1",
+    "sentences/zh-CN/HassClimateSetTemperature/temperature_only.yaml": "4da3d74f253a14e18f8b2675d591fdb7d176b9349dae267387bcc6b532fd71e9",
+    "sentences/zh-CN/HassLightSet/area_brightness.yaml": "38a4c61e50cc874a0b5d487afd272f765edbf73ec8b3f22ad8e1b45fa2d8b353",
+    "sentences/zh-CN/HassLightSet/brightness_only.yaml": "24d629645e6d4962afeb897ef2d9a669c5144768eed170891eb445e6dd98896e",
+    "sentences/zh-CN/HassLightSet/name_brightness.yaml": "af34c0db79f80f4f6827e45fcea409cfdc6b6f8d1266a831aa00bec6589fb1df",
+    "sentences/zh-CN/HassTurnOff/area_domain.yaml": "f8c6926f08cb01ad247763405b61eee5c18e0498da4b008247ff9feb14ea7ec5",
+    "sentences/zh-CN/HassTurnOff/domain_all.yaml": "d75c4987e4b3b702255532bc956b9d871793725be88e6c7b13a39a6fc174c8be",
+    "sentences/zh-CN/HassTurnOff/domain_only.yaml": "9154980519a5678c38794834aedcfe71948934bf7d2b5d5dd4137ef264fee77a",
+    "sentences/zh-CN/HassTurnOff/name_area.yaml": "2bc919a58c872d951117b90e76d296003bc83a61215cd50e869fdfc41af90e50",
+    "sentences/zh-CN/HassTurnOn/area_domain.yaml": "74f8b6ff49a0ad8c3c118bda2f11ccbd37773f9afb7d9cc2ccb22ea22a6852ab",
+    "sentences/zh-CN/HassTurnOn/domain_only.yaml": "8985d1fdeb7e1fbc25a673059c2df32272e32dad2f8e32d555c2937759174021",
+    "sentences/zh-CN/HassTurnOn/name_area.yaml": "33f9dbf1b33991cf62cb76f4637ef394bbcd9aca9b78813aa017ed967c5fc1d9",
+    "sentences/zh-CN/_common.yaml": "dcd0b3fd3721210ddcc20a93c2fa04d94cf797adc2939ba281a63cf2f0eed787"
+  }
+}
